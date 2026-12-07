@@ -1,4 +1,4 @@
-# Changelog — 1.0.3
+# DavSiegeWar changelog — 1.0.3
 
 OLD VERSION: **1.0.2**
 
@@ -47,3 +47,8 @@ Detailed FIXED ISSUES are in RELEASE_NOTES.md. FILES MODIFIED are in FILES_MODIF
 - Added permission checks, session/owner tags, GUI validation, boundary protections, duplicate reward/death protection, and bounded persistence execution.
 - Corrected unchanged bundled kit/ability defaults, with backups and preservation of edited files.
 - Added editable Maven source, setup documentation, 17 automated tests, and live integration test notes.
+
+## Verification
+
+- Java 25: 33 unit tests passed.
+- Exact release JAR started and passed bounded console and configuration checks on isolated Paper 26.2 build 134. Optional integrations and full multiplayer gameplay were not exercised in this pass.

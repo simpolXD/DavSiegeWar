@@ -1,6 +1,16 @@
-# AbyssalDominionSiegeWar 1.0.3
+# DavSiegeWar 1.0.3
 
 A Paper castle siege minigame with kits, a King objective, siege coins, statistics, leaderboards, inventory recovery and FAWE map regeneration.
+
+**DavSiegeWar** is the public display name. The Bukkit plugin ID `AbyssalDominionSiegeWar`, plugin data directory, commands, and permissions are unchanged.
+
+## Install or upgrade
+
+1. Download [`DavSiegeWar-1.0.3.jar`](https://github.com/simpolXD/SiegeWar/releases/latest), or compile this checkout on JDK 25 with `mvn clean verify` and use `target/AbyssalDominionSiegeWar-1.0.3.jar`.
+2. On a staging Paper 26.2 server, install FastAsyncWorldEdit and the configured integrations below. WorldGuard is required with the default configuration.
+3. Stop the server, back up the old JAR, the whole `plugins/AbyssalDominionSiegeWar/` directory and your arena worlds. Replace the JAR in `plugins/`; leave only one copy installed.
+4. Read [the upgrade and rollback procedure](UPGRADE_GUIDE.md) before starting. For database rollback, stop Paper and restore the matched prior JAR and pre-upgrade backups together; never downgrade the JAR against a migrated database without following that procedure.
+
 
 | Release field | Value |
 | --- | --- |
