@@ -1,5 +1,7 @@
 # DavSiegeWar 1.0.3
 
+<img src="assets/dav-siegewar-icon.webp" width="96" height="96" alt="DavSiegeWar icon">
+
 A Paper castle siege minigame with kits, a King objective, siege coins, statistics, leaderboards, inventory recovery and FAWE map regeneration.
 
 **DavSiegeWar** is the public display name. The Bukkit plugin ID `AbyssalDominionSiegeWar`, plugin data directory, commands, and permissions are unchanged.
